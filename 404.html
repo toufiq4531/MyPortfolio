@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<!-- GitHub Pages serves this for any missing path under /MyPortfolio/, at any depth,
+     so asset paths here are absolute. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found · Mohammad Tofiqul Islam</title>
+  <meta name="robots" content="noindex">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      var q = /[?&]theme=(light|dark)/.exec(location.search); if (q) t = q[1]; // preview override, not saved
+      if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+  <link rel="stylesheet" href="/MyPortfolio/assets/css/site.css">
+  <link rel="icon" href="/MyPortfolio/assets/img/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <main class="wrap page-hero" id="main">
+    <p class="mono" style="color:var(--accent)">error: pathspec did not match any file known to git</p>
+    <h1 style="margin-top:1.25rem">This page doesn't exist.</h1>
+    <p>The link may be old, or the address may have a typo.</p>
+    <p style="margin-top:2rem"><a class="btn btn--primary" href="/MyPortfolio/">Go to the home page</a></p>
+  </main>
+</body>
+</html>

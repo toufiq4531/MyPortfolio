@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Outside the lab · Mohammad Tofiqul Islam</title>
+  <meta name="description" content="Science fairs, sports, photography, volunteering and other activities of Mohammad Tofiqul Islam (Toufiq), with certificates.">
+  <link rel="canonical" href="https://toufiq4531.github.io/MyPortfolio/extracurricular.html">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      var q = /[?&]theme=(light|dark)/.exec(location.search); if (q) t = q[1]; // preview override, not saved
+      if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.dataset.theme = t;
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+  <meta name="theme-color" content="#f4f0e8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1115" media="(prefers-color-scheme: dark)">
+  <link rel="preload" href="assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Outside the lab · Mohammad Tofiqul Islam">
+  <meta property="og:description" content="Science fairs, sports, photography, volunteering and other activities.">
+  <meta property="og:url" content="https://toufiq4531.github.io/MyPortfolio/extracurricular.html">
+  <meta property="og:image" content="https://toufiq4531.github.io/MyPortfolio/assets/img/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Mohammad Tofiqul Islam, home">
+        <span>Toufiq<span class="brand__dot">.</span></span>
+        <span class="brand__sub" aria-hidden="true">outside the lab</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html#research">Research</a></li>
+          <li><a class="nav__link" href="index.html#publications">Publications</a></li>
+          <li><a class="nav__link" href="index.html#projects">Projects</a></li>
+          <li><a class="nav__link" href="index.html#contact">Contact</a></li>
+        </ul>
+        <button class="icon-btn theme-toggle" type="button" id="theme-toggle" aria-label="Switch to dark theme">
+          <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <mask id="moon-mask"><rect width="24" height="24" fill="#fff"/><circle class="moon-mask" cx="32" cy="-6" r="7" fill="#000"/></mask>
+            <circle class="sun-core" cx="12" cy="12" r="4.5" fill="currentColor" mask="url(#moon-mask)"/>
+            <g class="sun-rays" stroke="currentColor" stroke-width="1.75" stroke-linecap="round">
+              <path d="M12 1.75v2M12 20.25v2M1.75 12h2M20.25 12h2M4.75 4.75l1.4 1.4M17.85 17.85l1.4 1.4M4.75 19.25l1.4-1.4M17.85 6.15l1.4-1.4"/>
+            </g>
+          </svg>
+        </button>
+        <button class="icon-btn menu-btn" type="button" id="menu-btn" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round">
+            <path class="bar bar--1" d="M4 8h16"/><path class="bar bar--2" d="M4 16h16"/>
+          </svg>
+        </button>
+      </nav>
+    </div>
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <a href="index.html">Home <span class="mono">←</span></a>
+      <a href="index.html#research">Research <span class="mono">01</span></a>
+      <a href="index.html#publications">Publications <span class="mono">02</span></a>
+      <a href="index.html#projects">Projects <span class="mono">03</span></a>
+      <a href="index.html#contact">Contact <span class="mono">06</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero" id="intro" aria-labelledby="page-title">
+      <div class="wrap">
+        <p class="mono rise" style="--d:0;color:var(--ink-3)"><a class="link" href="index.html">← Back to research</a></p>
+        <h1 class="rise" id="page-title" style="--d:1;margin-top:1.5rem">Outside the lab</h1>
+        <p class="rise" style="--d:2">
+          Science fairs from school and college, sports, photography and volunteering. Select any certificate to see it full size.
+        </p>
+        <nav class="jump rise" style="--d:3" aria-label="Sections on this page" id="jump"></nav>
+      </div>
+    </section>
+
+    <div id="sections"></div>
+    <noscript><div class="wrap"><p>This gallery needs JavaScript to load.</p></div></noscript>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© <span id="year">2026</span> Mohammad Tofiqul Islam</p>
+      <p><a href="index.html">Home</a> · <a href="#top">Back to top ↑</a></p>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-title">
+    <div class="lightbox__bar">
+      <p class="mono" id="lightbox-title"></p>
+      <button class="icon-btn" type="button" id="lightbox-close" aria-label="Close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <img id="lightbox-img" alt="">
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="assets/js/extracurricular.js"></script>
+</body>
+</html>

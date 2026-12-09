@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mohammad Tofiqul Islam · Software Engineering Researcher</title>
+  <meta name="description" content="Mohammad Tofiqul Islam (Toufiq) is an M.Sc. student at the University of Saskatchewan doing software engineering research in the Software Research Lab. Publications, projects and CV.">
+  <meta name="author" content="Mohammad Tofiqul Islam">
+  <link rel="canonical" href="https://toufiq4531.github.io/MyPortfolio/">
+
+  <!-- Theme: set before first paint to avoid a flash. Saved choice wins, otherwise the OS setting. -->
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      var q = /[?&]theme=(light|dark)/.exec(location.search); if (q) t = q[1]; // preview override, not saved
+      if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.dataset.theme = t;
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+  <meta name="theme-color" content="#f4f0e8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1115" media="(prefers-color-scheme: dark)">
+
+  <link rel="preload" href="assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/fraunces-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <!-- Fetch the whole module graph in parallel instead of import-by-import. -->
+  <link rel="modulepreload" href="assets/js/main.js">
+  <link rel="modulepreload" href="assets/js/shared.js">
+  <link rel="modulepreload" href="assets/js/bibtex.js">
+  <link rel="modulepreload" href="data/profile.js">
+  <link rel="modulepreload" href="data/publications.js">
+  <link rel="modulepreload" href="data/projects.js">
+  <link rel="modulepreload" href="data/experience.js">
+  <link rel="modulepreload" href="data/research.js">
+  <link rel="modulepreload" href="data/service.js">
+  <link rel="modulepreload" href="data/skills.js">
+
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <!-- Social cards -->
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Mohammad Tofiqul Islam">
+  <meta property="og:title" content="Mohammad Tofiqul Islam · Software Engineering Researcher">
+  <meta property="og:description" content="M.Sc. student at the University of Saskatchewan studying how software changes over time and what AI-assisted development does to that history.">
+  <meta property="og:url" content="https://toufiq4531.github.io/MyPortfolio/">
+  <meta property="og:image" content="https://toufiq4531.github.io/MyPortfolio/assets/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Mohammad Tofiqul Islam, software engineering researcher, with a commit graph illustration">
+  <meta property="profile:first_name" content="Mohammad Tofiqul">
+  <meta property="profile:last_name" content="Islam">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mohammad Tofiqul Islam · Software Engineering Researcher">
+  <meta name="twitter:description" content="M.Sc. student at the University of Saskatchewan studying how software changes over time and what AI-assisted development does to that history.">
+  <meta name="twitter:image" content="https://toufiq4531.github.io/MyPortfolio/assets/img/og.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Mohammad Tofiqul Islam",
+    "alternateName": ["Toufiq", "M. Tofiqul Islam"],
+    "url": "https://toufiq4531.github.io/MyPortfolio/",
+    "image": "https://toufiq4531.github.io/MyPortfolio/assets/img/portrait-640.jpg",
+    "email": "mailto:pranto.toufiq001@gmail.com",
+    "jobTitle": "Software Engineering Researcher",
+    "affiliation": [
+      { "@type": "CollegeOrUniversity", "name": "University of Saskatchewan" },
+      { "@type": "ResearchOrganization", "name": "USask Software Research Lab" }
+    ],
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "American International University-Bangladesh" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Saskatoon", "addressRegion": "SK", "addressCountry": "CA" },
+    "knowsAbout": ["Software engineering", "Software maintenance and evolution", "Natural language processing", "Machine learning", "Explainable AI", "Computer vision"],
+    "sameAs": [
+      "https://github.com/toufiq4531",
+      "https://www.linkedin.com/in/islam-mohammad-tofiqul/"
+    ]
+  }
+  </script>
+</head>
+
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Header ============================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="wrap">
+      <a class="brand" href="#top" aria-label="Mohammad Tofiqul Islam, back to top">
+        <span>Toufiq<span class="brand__dot">.</span></span>
+        <span class="brand__sub" aria-hidden="true">srlab / usask</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#research">Research</a></li>
+          <li><a class="nav__link" href="#publications">Publications</a></li>
+          <li><a class="nav__link" href="#projects">Projects</a></li>
+          <li><a class="nav__link" href="#experience">Experience</a></li>
+          <li><a class="nav__link" href="#contact">Contact</a></li>
+        </ul>
+
+        <button class="icon-btn theme-toggle" type="button" id="theme-toggle" aria-label="Switch to dark theme">
+          <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <mask id="moon-mask"><rect width="24" height="24" fill="#fff"/><circle class="moon-mask" cx="32" cy="-6" r="7" fill="#000"/></mask>
+            <circle class="sun-core" cx="12" cy="12" r="4.5" fill="currentColor" mask="url(#moon-mask)"/>
+            <g class="sun-rays" stroke="currentColor" stroke-width="1.75" stroke-linecap="round">
+              <path d="M12 1.75v2M12 20.25v2M1.75 12h2M20.25 12h2M4.75 4.75l1.4 1.4M17.85 17.85l1.4 1.4M4.75 19.25l1.4-1.4M17.85 6.15l1.4-1.4"/>
+            </g>
+          </svg>
+        </button>
+
+        <button class="icon-btn menu-btn" type="button" id="menu-btn" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round">
+            <path class="bar bar--1" d="M4 8h16"/><path class="bar bar--2" d="M4 16h16"/>
+          </svg>
+        </button>
+      </nav>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <a href="#research">Research <span class="mono">01</span></a>
+      <a href="#publications">Publications <span class="mono">02</span></a>
+      <a href="#projects">Projects <span class="mono">03</span></a>
+      <a href="#experience">Experience <span class="mono">04</span></a>
+      <a href="#contact">Contact <span class="mono">06</span></a>
+      <a href="resume.pdf">CV (PDF) <span class="mono">↓</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero ============================================================== -->
+    <section class="hero" id="intro" aria-labelledby="hero-name">
+      <div class="wrap">
+        <p class="hero__kicker mono rise" style="--d:0">
+          <span><span class="pulse" aria-hidden="true"></span>M.Sc. Computer Science, University of Saskatchewan</span>
+          <span class="sep" aria-hidden="true">/</span>
+          <span>Software Research Lab</span>
+        </p>
+
+        <h1 class="hero__name" id="hero-name">
+          <span class="line"><span style="--d:1">Mohammad</span></span>
+          <span class="line"><span style="--d:2">Tofiqul <em>Islam</em></span></span>
+        </h1>
+
+        <div class="hero__grid">
+          <p class="hero__lede rise" style="--d:4">
+            I study how software changes over time, and what AI&#8209;assisted development does to <em>that history</em>.
+          </p>
+
+          <div class="hero__side">
+            <p class="hero__meta rise" style="--d:5">
+              Most people call me Toufiq. Before Saskatchewan I worked on NLP and computer vision research in
+              Dhaka and, remotely, with a lab in Nottingham.
+            </p>
+            <div class="hero__ctas rise" style="--d:6">
+              <a class="btn btn--primary" href="#publications">Publications <span class="arrow arrow--down" aria-hidden="true">↓</span></a>
+              <a class="btn" href="#projects">Projects</a>
+              <a class="btn" href="#contact">Contact</a>
+            </div>
+            <p class="hero__cv rise" style="--d:7"><a class="link" href="resume.pdf">Download CV (PDF)</a></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Signature visual: a live commit graph. A fix lands on main, then gets
+           cherry-picked back to the release branches, carrying its AI
+           co-author trailer with it. Decorative; drawn by assets/js/commit-graph.js -->
+      <figure class="graph rise" style="--d:8" id="graph" role="img"
+              aria-label="Animated commit graph. New commits land on the main branch, and fixes are cherry-picked back to two release branches.">
+        <svg class="graph__svg" id="graph-svg" aria-hidden="true" focusable="false"></svg>
+        <p class="graph__caption mono" id="graph-caption" aria-hidden="true"></p>
+        <div class="graph__tip" id="graph-tip" aria-hidden="true"></div>
+      </figure>
+    </section>
+
+    <!-- About ============================================================= -->
+    <section class="section section--flush" id="about" aria-labelledby="about-title">
+      <div class="wrap section__inner">
+        <p class="section__label mono"><span class="n">00</span><span>About</span></p>
+        <div class="section__body">
+          <h2 class="section__title reveal" id="about-title">Research first, with a habit of <em>building things</em>.</h2>
+          <div class="about">
+            <figure class="about__figure reveal">
+              <div class="about__photo">
+                <img src="assets/img/portrait-640.jpg"
+                     srcset="assets/img/portrait-400.jpg 400w, assets/img/portrait-640.jpg 634w"
+                     sizes="(min-width: 80rem) 18rem, (min-width: 48rem) 15rem, 20rem"
+                     width="634" height="792" loading="lazy" decoding="async"
+                     alt="Portrait of Mohammad Tofiqul Islam in a maroon blazer and white shirt">
+              </div>
+              <figcaption class="mono">Saskatoon, SK</figcaption>
+            </figure>
+
+            <div class="about__text reveal">
+              <p>
+                I'm Toufiq. Since September 2026 I've been an M.Sc. student in Computer Science at the University of
+                Saskatchewan, where I do research in the Software Research Lab and work as a graduate teaching assistant.
+              </p>
+              <p>
+                I did my B.Sc. in Computer Science and Engineering at American International University-Bangladesh and
+                finished with a CGPA of 3.96. Most of my research there was applied machine learning. I built a
+                DeBERTa-BiLSTM model to detect bias in Bangladeshi news and worked on catching shilling attacks written by
+                LLMs. I also spent five months as a remote research intern with the Applied Intelligence and Informatics
+                Lab in Nottingham.
+              </p>
+              <p>
+                At SRLab I'm closer to software engineering itself: how code changes over time, and what AI coding
+                tools do to the history we rely on to understand it.
+              </p>
+              <p>
+                I also like building small things people can use, like a Telegram bot that answers religious questions
+                with Quran and Hadith references. Before university I spent a lot of time at science fairs, and there's
+                a <a class="link" href="extracurricular.html">page for that side of things</a>.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research interests =============================================== -->
+    <section class="section" id="research" aria-labelledby="research-title">
+      <div class="wrap section__inner">
+        <p class="section__label mono"><span class="n">01</span><span>Research</span></p>
+        <div class="section__body">
+          <h2 class="section__title reveal" id="research-title">What I work on</h2>
+          <ol class="interests" id="interests"></ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Publications ====================================================== -->
+    <section class="section" id="publications" aria-labelledby="pubs-title">
+      <div class="wrap section__inner">
+        <p class="section__label mono"><span class="n">02</span><span>Publications</span></p>
+        <div class="section__body">
+          <h2 class="section__title reveal" id="pubs-title">Papers</h2>
+          <div class="filters" id="pub-filters"></div>
+          <ol class="pubs" id="pubs"></ol>
+          <p class="empty" id="pubs-empty" hidden>No papers match these filters.</p>
+          <noscript><p>The publication list needs JavaScript. The <a href="resume.pdf">CV (PDF)</a> has the full list.</p></noscript>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects ========================================================== -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="wrap section__inner">
+        <p class="section__label mono"><span class="n">03</span><span>Projects</span></p>
+        <div class="section__body">
+          <h2 class="section__title reveal" id="projects-title">Things I've built</h2>
+          <ol class="projects" id="projects-list"></ol>
+          <h3 class="subhead" id="more-projects-title">More on GitHub <a class="link mono" href="https://github.com/toufiq4531">All repositories <span class="arrow" aria-hidden="true">↗</span></a></h3>
+          <ul class="more-projects" id="more-projects" aria-labelledby="more-projects-title"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & education =========================================== -->
+    <section class="section" id="experience" aria-labelledby="exp-title">
+      <div class="wrap section__inner">
+        <p class="section__label mono"><span class="n">04</span><span>Experience</span></p>
+        <div class="section__body">
+          <h2 class="section__title reveal" id="exp-title">Where I've worked and studied</h2>
+          <div class="columns" style="margin-top:2.5rem">
+            <div>
+              <h3 class="subhead">Experience</h3>
+              <ol class="timeline" id="experience-list"></ol>
+            </div>
+            <div>
+              <h3 class="subhead">Education</h3>
+              <ol class="timeline" id="education-list"></ol>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service, certifications, skills ================================== -->
+    <section class="section" id="certifications" aria-labelledby="more-title">
+      <div class="wrap section__inner">
+        <p class="section__label mono"><span class="n">05</span><span>Service &amp; skills</span></p>
+        <div class="section__body">
+          <h2 class="section__title reveal" id="more-title">Service, certificates and tools</h2>
+          <div class="columns" style="margin-top:2.5rem">
+            <div>
+              <h3 class="subhead">Service and leadership</h3>
+              <ul class="plain-list" id="service-list"></ul>
+            </div>
+            <div>
+              <h3 class="subhead">Certifications</h3>
+              <ul class="plain-list" id="cert-list"></ul>
+            </div>
+          </div>
+          <h3 class="subhead" id="skills">Skills</h3>
+          <div class="skills" id="skills-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact =========================================================== -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="wrap section__inner">
+        <p class="section__label mono"><span class="n">06</span><span>Contact</span></p>
+        <div class="section__body">
+          <h2 class="section__title reveal" id="contact-title">Email is the best way to reach me.</h2>
+          <p class="section__intro reveal">
+            I'm happy to talk about research collaborations, my papers, or anything on this page.
+          </p>
+          <a class="contact__email reveal" id="contact-email" href="mailto:pranto.toufiq001@gmail.com">pranto.toufiq001@gmail.com</a>
+          <div class="contact__row reveal">
+            <button class="btn" type="button" id="copy-email">Copy address</button>
+            <a class="btn btn--primary" href="resume.pdf" download>Download CV <span class="arrow arrow--down" aria-hidden="true">↓</span></a>
+          </div>
+          <ul class="contact__links reveal" id="contact-links">
+            <li><a class="link" href="https://github.com/toufiq4531">GitHub <span class="arrow" aria-hidden="true">↗</span></a></li>
+            <li><a class="link" href="https://www.linkedin.com/in/islam-mohammad-tofiqul/">LinkedIn <span class="arrow" aria-hidden="true">↗</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© <span id="year">2026</span> Mohammad Tofiqul Islam · Saskatoon</p>
+      <p><a href="extracurricular.html">Outside the lab</a> · <a href="#top">Back to top ↑</a></p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="assets/js/main.js"></script>
+</body>
+</html>
